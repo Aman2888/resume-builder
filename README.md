@@ -65,8 +65,5 @@ To run the project in your local environment, follow these steps:
 
 ## Screenshots
 
-### Main View
-![Main View](mainview.png)
-
 ### Resume Builder
 ![Resume Builder](ResumeBuilder.png)
