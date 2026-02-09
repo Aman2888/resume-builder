@@ -63,7 +63,7 @@ To run the project in your local environment, follow these steps:
 1. npm install (Install dependencies)
 2. npm start (Start the app)
 
-## Screenshots
+## Screenshot
 
 ### Resume Builder
 ![Resume Builder](ResumeBuilder.png)
